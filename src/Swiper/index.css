@@ -1,0 +1,44 @@
+.swiper-wrapper-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+}
+.swiper-container .swiper-wrapper {
+    transition-timing-function: linear !important;
+  }
+
+.swiper-container {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.swiper-container .swiper {
+  width: 100%;
+}
+
+.swiper-container .swiper-slide {
+  width: auto !important;
+  max-width: 300px;
+}
+
+.swiper-button-custom {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  cursor: pointer;
+}
+
+.swiper-button-custom:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
